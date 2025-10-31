@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiddle Leaf Fig - PlantShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>🌱 PlantShop</h1>
+                </div>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="cart.html" class="nav-link">Cart (<span id="cart-count">0</span>)</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="product-detail">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a> >
+                    <a href="products.html">Products</a> >
+                    <span>Fiddle Leaf Fig</span>
+                </div>
+
+                <div class="product-detail-content">
+                    <div class="product-detail-image">
+                        <div class="cartoon-plant-image plant-2 large">
+                            🌳
+                        </div>
+                    </div>
+
+                    <div class="product-detail-info">
+                        <h1 class="product-detail-name">Fiddle Leaf Fig</h1>
+                        <div class="product-detail-price">$39.99</div>
+
+                        <div class="product-description-full">
+                            <p>The Fiddle Leaf Fig (Ficus lyrata) is the ultimate statement plant, beloved by interior designers and plant enthusiasts alike. With its large, glossy, violin-shaped leaves and tree-like growth habit, this striking plant can transform any room into a sophisticated jungle oasis.</p>
+
+                            <p>Native to western Africa, this elegant plant can grow up to 6-10 feet tall indoors, making it perfect for filling empty corners or creating dramatic focal points. The leaves can grow up to 18 inches long, creating an impressive canopy that adds both height and visual interest to your space.</p>
+                        </div>
+
+                        <div class="care-info">
+                            <h3>Plant Care Information</h3>
+
+                            <div class="care-section">
+                                <div class="care-item">
+                                    <div class="care-icon">☀️</div>
+                                    <div class="care-details">
+                                        <h4>Light Requirements</h4>
+                                        <p><strong>Bright, indirect light</strong></p>
+                                        <p>Needs plenty of bright, filtered light to thrive. Place near a south or east-facing window with sheer curtains. Insufficient light causes leaf drop and leggy growth.</p>
+                                    </div>
+                                </div>
+
+                                <div class="care-item">
+                                    <div class="care-icon">💧</div>
+                                    <div class="care-details">
+                                        <h4>Water Requirements</h4>
+                                        <p><strong>Water when top inch is dry</strong></p>
+                                        <p>Water thoroughly when the top 1 inch of soil feels dry, usually every 7-10 days. Ensure good drainage as these plants are sensitive to overwatering.</p>
+                                    </div>
+                                </div>
+
+                                <div class="care-item">
+                                    <div class="care-icon">🌡️</div>
+                                    <div class="care-details">
+                                        <h4>Temperature & Humidity</h4>
+                                        <p><strong>65-75°F (18-24°C)</strong></p>
+                                        <p>Prefers stable temperatures and moderate humidity (40-50%). Avoid cold drafts and sudden temperature changes which can cause leaf drop.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <label for="quantity">Quantity:</label>
+                                <select id="quantity" name="quantity">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                </select>
+                            </div>
+                            <button class="add-to-cart-btn large"
+                                    data-product-id="2"
+                                    data-product-name="Fiddle Leaf Fig"
+                                    data-product-price="39.99"
+                                    data-testid="add-to-cart">
+                                Add to Cart - $39.99
+                            </button>
+                        </div>
+
+                        <div class="product-features">
+                            <h3>Why Choose This Plant?</h3>
+                            <ul>
+                                <li>✅ Stunning architectural presence</li>
+                                <li>✅ Large, glossy leaves</li>
+                                <li>✅ Can grow quite tall (6-10 feet)</li>
+                                <li>✅ Perfect statement piece</li>
+                                <li>✅ Designer favorite</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 PlantShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

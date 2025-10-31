@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>PlantShop - Home</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="nav-container">
+                    <div class="nav-logo">
+                        <h1>🌱 PlantShop</h1>
+                    </div>
+                    <div class="nav-menu">
+                        <a href="index.html" class="nav-link active">Home</a>
+                        <a href="products.html" class="nav-link">Products</a>
+                        <a href="cart.html" class="nav-link"
+                            >Cart (<span id="cart-count">0</span>)</a
+                        >
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>Welcome to PlantShop</h2>
+                    <p>
+                        Discover beautiful plants to brighten your home and
+                        garden
+                    </p>
+                    <a href="products.html" class="cta-button">Shop Now</a>
+                </div>
+            </section>
+
+            <section class="featured-products">
+                <div class="container">
+                    <h3>Featured Products</h3>
+                    <div class="products-grid">
+                        <div
+                            class="product-card"
+                            data-testid="featured-product-1"
+                        >
+                            <a href="product-1.html" class="product-link">
+                                <div class="cartoon-plant-image plant-1">
+                                    🌿
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">
+                                        Monstera Deliciosa
+                                    </h4>
+                                    <p class="product-description">
+                                        Beautiful split-leaf plant perfect for
+                                        indoor spaces
+                                    </p>
+                                    <div class="product-price">$24.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="1"
+                                data-product-name="Monstera Deliciosa"
+                                data-product-price="24.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div
+                            class="product-card"
+                            data-testid="featured-product-2"
+                        >
+                            <a href="product-2.html" class="product-link">
+                                <div class="cartoon-plant-image plant-2">
+                                    🌳
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">
+                                        Fiddle Leaf Fig
+                                    </h4>
+                                    <p class="product-description">
+                                        Elegant tree-like plant with large
+                                        glossy leaves
+                                    </p>
+                                    <div class="product-price">$39.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="2"
+                                data-product-name="Fiddle Leaf Fig"
+                                data-product-price="39.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div
+                            class="product-card"
+                            data-testid="featured-product-3"
+                        >
+                            <a href="product-3.html" class="product-link">
+                                <div class="cartoon-plant-image plant-3">
+                                    🐍🌱
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">Snake Plant</h4>
+                                    <p class="product-description">
+                                        Low-maintenance plant perfect for
+                                        beginners
+                                    </p>
+                                    <div class="product-price">$19.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="3"
+                                data-product-name="Snake Plant"
+                                data-product-price="19.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2024 PlantShop. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

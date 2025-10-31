@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monstera Deliciosa - PlantShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>🌱 PlantShop</h1>
+                </div>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="cart.html" class="nav-link">Cart (<span id="cart-count">0</span>)</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="product-detail">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a> >
+                    <a href="products.html">Products</a> >
+                    <span>Monstera Deliciosa</span>
+                </div>
+
+                <div class="product-detail-content">
+                    <div class="product-detail-image">
+                        <div class="cartoon-plant-image plant-1 large">
+                            🌿
+                        </div>
+                    </div>
+
+                    <div class="product-detail-info">
+                        <h1 class="product-detail-name">Monstera Deliciosa</h1>
+                        <div class="product-detail-price">$24.99</div>
+
+                        <div class="product-description-full">
+                            <p>The Monstera Deliciosa, also known as the Swiss Cheese Plant, is a stunning tropical houseplant famous for its distinctive split leaves and fenestrations (holes). This Instagram-famous plant brings a bold, tropical feel to any space with its dramatic foliage that develops unique splits and holes as it matures.</p>
+
+                            <p>Native to the rainforests of Central America, this climbing plant can grow quite large indoors, making it a perfect statement piece for your living room, bedroom, or office. Young plants start with heart-shaped solid leaves, but as they mature, they develop their characteristic splits and holes.</p>
+                        </div>
+
+                        <div class="care-info">
+                            <h3>Plant Care Information</h3>
+
+                            <div class="care-section">
+                                <div class="care-item">
+                                    <div class="care-icon">☀️</div>
+                                    <div class="care-details">
+                                        <h4>Light Requirements</h4>
+                                        <p><strong>Bright, indirect light</strong></p>
+                                        <p>Prefers bright, filtered light. Can tolerate some morning sun but avoid harsh afternoon sunlight which can scorch the leaves. East or north-facing windows are ideal.</p>
+                                    </div>
+                                </div>
+
+                                <div class="care-item">
+                                    <div class="care-icon">💧</div>
+                                    <div class="care-details">
+                                        <h4>Water Requirements</h4>
+                                        <p><strong>Moderate watering</strong></p>
+                                        <p>Water when the top 1-2 inches of soil feel dry. Usually every 1-2 weeks. Allow excess water to drain completely. Reduce watering in winter months.</p>
+                                    </div>
+                                </div>
+
+                                <div class="care-item">
+                                    <div class="care-icon">🌡️</div>
+                                    <div class="care-details">
+                                        <h4>Temperature & Humidity</h4>
+                                        <p><strong>65-80°F (18-27°C)</strong></p>
+                                        <p>Enjoys warm temperatures and high humidity (50-60%). Mist occasionally or use a humidifier during dry seasons.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <label for="quantity">Quantity:</label>
+                                <select id="quantity" name="quantity">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                </select>
+                            </div>
+                            <button class="add-to-cart-btn large"
+                                    data-product-id="1"
+                                    data-product-name="Monstera Deliciosa"
+                                    data-product-price="24.99"
+                                    data-testid="add-to-cart">
+                                Add to Cart - $24.99
+                            </button>
+                        </div>
+
+                        <div class="product-features">
+                            <h3>Why Choose This Plant?</h3>
+                            <ul>
+                                <li>✅ Air purifying qualities</li>
+                                <li>✅ Fast growing and rewarding</li>
+                                <li>✅ Develops unique leaf patterns</li>
+                                <li>✅ Perfect for beginners</li>
+                                <li>✅ Instagram-worthy statement plant</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 PlantShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

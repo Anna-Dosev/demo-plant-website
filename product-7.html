@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubber Plant - PlantShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>🌱 PlantShop</h1>
+                </div>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="cart.html" class="nav-link">Cart (<span id="cart-count">0</span>)</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="product-detail">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a> >
+                    <a href="products.html">Products</a> >
+                    <span>Rubber Plant</span>
+                </div>
+
+                <div class="product-detail-content">
+                    <div class="product-detail-image">
+                        <div class="cartoon-plant-image plant-4 large">
+                            🌲
+                        </div>
+                    </div>
+
+                    <div class="product-detail-info">
+                        <h1 class="product-detail-name">Rubber Plant</h1>
+                        <div class="product-detail-price">$29.99</div>
+
+                        <div class="product-description-full">
+                            <p>The Rubber Plant (Ficus elastica) is a classic houseplant known for its thick, glossy leaves and sturdy growth habit. This attractive plant features large, oval-shaped leaves with a beautiful shine that adds elegance to any indoor space.</p>
+
+                            <p>Originally from India and Southeast Asia, the Rubber Plant is prized for its easy care requirements and ability to grow into an impressive tree-like specimen indoors. Its burgundy-tinted new growth and deep green mature leaves create a beautiful contrast that complements any decor style.</p>
+                        </div>
+
+                        <div class="care-info">
+                            <h3>Plant Care Information</h3>
+
+                            <div class="care-section">
+                                <div class="care-item">
+                                    <div class="care-icon">☀️</div>
+                                    <div class="care-details">
+                                        <h4>Light Requirements</h4>
+                                        <p><strong>Bright, indirect light</strong></p>
+                                        <p>Thrives in bright, filtered light but can tolerate medium light conditions. Some morning sun is beneficial, but avoid harsh afternoon sunlight that can scorch the leaves.</p>
+                                    </div>
+                                </div>
+
+                                <div class="care-item">
+                                    <div class="care-icon">💧</div>
+                                    <div class="care-details">
+                                        <h4>Water Requirements</h4>
+                                        <p><strong>Moderate watering</strong></p>
+                                        <p>Water when the top inch of soil feels dry, typically every 7-10 days. Allow excess water to drain completely. Reduce watering frequency during winter months.</p>
+                                    </div>
+                                </div>
+
+                                <div class="care-item">
+                                    <div class="care-icon">🌡️</div>
+                                    <div class="care-details">
+                                        <h4>Temperature & Humidity</h4>
+                                        <p><strong>65-78°F (18-26°C)</strong></p>
+                                        <p>Prefers warm, stable temperatures and moderate humidity. Can adapt to average home humidity levels but appreciates occasional misting of leaves.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <label for="quantity">Quantity:</label>
+                                <select id="quantity" name="quantity">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                </select>
+                            </div>
+                            <button class="add-to-cart-btn large"
+                                    data-product-id="4"
+                                    data-product-name="Rubber Plant"
+                                    data-product-price="29.99"
+                                    data-testid="add-to-cart">
+                                Add to Cart - $29.99
+                            </button>
+                        </div>
+
+                        <div class="product-features">
+                            <h3>Why Choose This Plant?</h3>
+                            <ul>
+                                <li>✅ Glossy, attractive foliage</li>
+                                <li>✅ Easy care and forgiving</li>
+                                <li>✅ Natural air purifier</li>
+                                <li>✅ Fast-growing statement plant</li>
+                                <li>✅ Burgundy new growth adds color</li>
+                                <li>✅ Can grow quite large indoors</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 PlantShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Plant - PlantShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>🌱 PlantShop</h1>
+                </div>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="cart.html" class="nav-link">Cart (<span id="cart-count">0</span>)</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="product-detail">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a> >
+                    <a href="products.html">Products</a> >
+                    <span>Snake Plant</span>
+                </div>
+
+                <div class="product-detail-content">
+                    <div class="product-detail-image">
+                        <div class="cartoon-plant-image plant-3 large">
+                            🐍🌱
+                        </div>
+                    </div>
+
+                    <div class="product-detail-info">
+                        <h1 class="product-detail-name">Snake Plant</h1>
+                        <div class="product-detail-price">$19.99</div>
+
+                        <div class="product-description-full">
+                            <p>The Snake Plant (Sansevieria trifasciata), also known as Mother-in-Law's Tongue, is the ultimate beginner-friendly houseplant. With its striking upright leaves featuring yellow edges and dark green patterns, this architectural plant is both beautiful and incredibly resilient.</p>
+
+                            <p>This nearly indestructible plant is perfect for busy lifestyles, low-light conditions, and anyone who wants a beautiful plant without the fuss. Native to West Africa, it's known for its air-purifying qualities and ability to release oxygen at night, making it perfect for bedrooms.</p>
+                        </div>
+
+                        <div class="care-info">
+                            <h3>Plant Care Information</h3>
+
+                            <div class="care-section">
+                                <div class="care-item">
+                                    <div class="care-icon">🌙</div>
+                                    <div class="care-details">
+                                        <h4>Light Requirements</h4>
+                                        <p><strong>Low to bright indirect light</strong></p>
+                                        <p>Extremely adaptable! Tolerates low light conditions but grows faster in bright, indirect light. Can even handle some direct sunlight. Perfect for offices and dim corners.</p>
+                                    </div>
+                                </div>
+
+                                <div class="care-item">
+                                    <div class="care-icon">🏜️</div>
+                                    <div class="care-details">
+                                        <h4>Water Requirements</h4>
+                                        <p><strong>Very low water needs</strong></p>
+                                        <p>Water only when soil is completely dry, usually every 2-6 weeks depending on season and light. Overwatering is the main cause of problems - when in doubt, don't water!</p>
+                                    </div>
+                                </div>
+
+                                <div class="care-item">
+                                    <div class="care-icon">🌡️</div>
+                                    <div class="care-details">
+                                        <h4>Temperature & Humidity</h4>
+                                        <p><strong>60-80°F (15-27°C)</strong></p>
+                                        <p>Very tolerant of temperature fluctuations and low humidity. Can handle dry indoor air with no problems. Avoid temperatures below 50°F (10°C).</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <label for="quantity">Quantity:</label>
+                                <select id="quantity" name="quantity">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                </select>
+                            </div>
+                            <button class="add-to-cart-btn large"
+                                    data-product-id="3"
+                                    data-product-name="Snake Plant"
+                                    data-product-price="19.99"
+                                    data-testid="add-to-cart">
+                                Add to Cart - $19.99
+                            </button>
+                        </div>
+
+                        <div class="product-features">
+                            <h3>Why Choose This Plant?</h3>
+                            <ul>
+                                <li>✅ Perfect for beginners</li>
+                                <li>✅ Tolerates neglect and low light</li>
+                                <li>✅ Air purifying - releases O2 at night</li>
+                                <li>✅ Striking architectural appearance</li>
+                                <li>✅ Rarely needs repotting</li>
+                                <li>✅ Pet-friendly alternative available</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 PlantShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

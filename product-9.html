@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Aloe Vera - PlantShop</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="nav-container">
+                    <div class="nav-logo">
+                        <h1>🌱 PlantShop</h1>
+                    </div>
+                    <div class="nav-menu">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="products.html" class="nav-link">Products</a>
+                        <a href="cart.html" class="nav-link"
+                            >Cart (<span id="cart-count">0</span>)</a
+                        >
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="product-detail">
+                <div class="container">
+                    <div class="breadcrumbs">
+                        <a href="index.html">Home</a> >
+                        <a href="products.html">Products</a> >
+                        <span>Aloe Vera</span>
+                    </div>
+
+                    <div class="product-detail-content">
+                        <div class="product-detail-image">
+                            <div class="cartoon-plant-image plant-9 large">
+                                🌵
+                            </div>
+                        </div>
+
+                        <div class="product-detail-info">
+                            <h1 class="product-detail-name">Aloe Vera</h1>
+                            <div class="product-detail-price">$18.99</div>
+
+                            <div class="product-description-full">
+                                <p>
+                                    Aloe Vera is a remarkable succulent plant
+                                    renowned for its healing properties and
+                                    striking appearance. With thick, fleshy
+                                    leaves arranged in a rosette pattern, this
+                                    plant stores water and beneficial compounds
+                                    that have been used for medicinal purposes
+                                    for thousands of years.
+                                </p>
+
+                                <p>
+                                    Native to the Arabian Peninsula, Aloe Vera
+                                    is incredibly low-maintenance and perfect
+                                    for beginners. The gel inside its leaves can
+                                    be used to soothe burns, cuts, and skin
+                                    irritations, making it both a beautiful
+                                    houseplant and a natural first-aid remedy
+                                    right at your fingertips.
+                                </p>
+                            </div>
+
+                            <div class="care-info">
+                                <h3>Plant Care Information</h3>
+
+                                <div class="care-section">
+                                    <div class="care-item">
+                                        <div class="care-icon">☀️</div>
+                                        <div class="care-details">
+                                            <h4>Light Requirements</h4>
+                                            <p>
+                                                <strong
+                                                    >Bright, direct
+                                                    light</strong
+                                                >
+                                            </p>
+                                            <p>
+                                                Loves bright light and can
+                                                tolerate direct sunlight. Place
+                                                near a south or west-facing
+                                                window for best growth. Can
+                                                handle some shade but grows more
+                                                slowly in low light conditions.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="care-item">
+                                        <div class="care-icon">💧</div>
+                                        <div class="care-details">
+                                            <h4>Water Requirements</h4>
+                                            <p>
+                                                <strong
+                                                    >Very low water
+                                                    needs</strong
+                                                >
+                                            </p>
+                                            <p>
+                                                Water deeply but infrequently.
+                                                Allow soil to dry completely
+                                                between waterings, usually every
+                                                2-3 weeks. Water less in winter.
+                                                Overwatering is the most common
+                                                cause of problems.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="care-item">
+                                        <div class="care-icon">🌡️</div>
+                                        <div class="care-details">
+                                            <h4>Temperature & Humidity</h4>
+                                            <p>
+                                                <strong
+                                                    >60-80°F (15-27°C)</strong
+                                                >
+                                            </p>
+                                            <p>
+                                                Very tolerant of temperature
+                                                fluctuations and low humidity.
+                                                Prefers warm, dry conditions.
+                                                Avoid temperatures below 50°F
+                                                (10°C) and doesn't need high
+                                                humidity.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="product-actions">
+                                <div class="quantity-selector">
+                                    <label for="quantity">Quantity:</label>
+                                    <select id="quantity" name="quantity">
+                                        <option value="1">1</option>
+                                        <option value="2">2</option>
+                                        <option value="3">3</option>
+                                        <option value="4">4</option>
+                                        <option value="5">5</option>
+                                    </select>
+                                </div>
+                                <button
+                                    class="add-to-cart-btn large"
+                                    data-product-id="9"
+                                    data-product-name="Aloe Vera"
+                                    data-product-price="18.99"
+                                    data-testid="add-to-cart"
+                                >
+                                    Add to Cart - $18.99
+                                </button>
+                            </div>
+
+                            <div class="product-features">
+                                <h3>Why Choose This Plant?</h3>
+                                <ul>
+                                    <li>✅ Natural healing properties</li>
+                                    <li>✅ Extremely low maintenance</li>
+                                    <li>✅ Drought tolerant succulent</li>
+                                    <li>✅ Perfect for beginners</li>
+                                    <li>✅ Natural first-aid remedy</li>
+                                    <li>✅ Produces offset "pups"</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2024 PlantShop. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Golden Pothos - PlantShop</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="nav-container">
+                    <div class="nav-logo">
+                        <h1>🌱 PlantShop</h1>
+                    </div>
+                    <div class="nav-menu">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="products.html" class="nav-link">Products</a>
+                        <a href="cart.html" class="nav-link"
+                            >Cart (<span id="cart-count">0</span>)</a
+                        >
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="product-detail">
+                <div class="container">
+                    <div class="breadcrumbs">
+                        <a href="index.html">Home</a> >
+                        <a href="products.html">Products</a> >
+                        <span>Golden Pothos</span>
+                    </div>
+
+                    <div class="product-detail-content">
+                        <div class="product-detail-image">
+                            <div class="cartoon-plant-image plant-5 large">
+                                🍃
+                            </div>
+                        </div>
+
+                        <div class="product-detail-info">
+                            <h1 class="product-detail-name">Golden Pothos</h1>
+                            <div class="product-detail-price">$15.99</div>
+
+                            <div class="product-description-full">
+                                <p>
+                                    The Golden Pothos (Epipremnum aureum) is one
+                                    of the most popular and versatile
+                                    houseplants, perfect for both beginners and
+                                    experienced plant parents. With its
+                                    heart-shaped leaves featuring beautiful
+                                    golden variegation, this trailing vine
+                                    brings natural beauty to any space.
+                                </p>
+
+                                <p>
+                                    Native to the Solomon Islands, this
+                                    adaptable plant is perfect for hanging
+                                    baskets, shelves, or trained up a moss pole.
+                                    Its cascading vines can grow several feet
+                                    long, creating a lush, jungle-like
+                                    atmosphere. The Golden Pothos is also known
+                                    for its excellent air-purifying qualities.
+                                </p>
+                            </div>
+
+                            <div class="care-info">
+                                <h3>Plant Care Information</h3>
+
+                                <div class="care-section">
+                                    <div class="care-item">
+                                        <div class="care-icon">☀️</div>
+                                        <div class="care-details">
+                                            <h4>Light Requirements</h4>
+                                            <p>
+                                                <strong
+                                                    >Bright, indirect
+                                                    light</strong
+                                                >
+                                            </p>
+                                            <p>
+                                                Very adaptable! Thrives in
+                                                bright, indirect light but
+                                                tolerates low light conditions
+                                                well. Variegation is more
+                                                pronounced in brighter light.
+                                                Avoid direct sunlight which can
+                                                scorch leaves.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="care-item">
+                                        <div class="care-icon">💧</div>
+                                        <div class="care-details">
+                                            <h4>Water Requirements</h4>
+                                            <p>
+                                                <strong
+                                                    >Moderate watering</strong
+                                                >
+                                            </p>
+                                            <p>
+                                                Water when top 1-2 inches of
+                                                soil feel dry, usually every 1-2
+                                                weeks. Pothos prefers to dry out
+                                                slightly between waterings. Very
+                                                forgiving if you occasionally
+                                                forget to water.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="care-item">
+                                        <div class="care-icon">🌡️</div>
+                                        <div class="care-details">
+                                            <h4>Temperature & Humidity</h4>
+                                            <p>
+                                                <strong
+                                                    >65-78°F (18-26°C)</strong
+                                                >
+                                            </p>
+                                            <p>
+                                                Very tolerant of average home
+                                                conditions. Adapts well to low
+                                                humidity and temperature
+                                                fluctuations. Grows faster in
+                                                higher humidity but not
+                                                required.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="product-actions">
+                                <div class="quantity-selector">
+                                    <label for="quantity">Quantity:</label>
+                                    <select id="quantity" name="quantity">
+                                        <option value="1">1</option>
+                                        <option value="2">2</option>
+                                        <option value="3">3</option>
+                                        <option value="4">4</option>
+                                        <option value="5">5</option>
+                                    </select>
+                                </div>
+                                <button
+                                    class="add-to-cart-btn large"
+                                    data-product-id="5"
+                                    data-product-name="Golden Pothos"
+                                    data-product-price="15.99"
+                                    data-testid="add-to-cart"
+                                >
+                                    Add to Cart - $15.99
+                                </button>
+                            </div>
+
+                            <div class="product-features">
+                                <h3>Why Choose This Plant?</h3>
+                                <ul>
+                                    <li>✅ Beautiful golden variegation</li>
+                                    <li>✅ Perfect for beginners</li>
+                                    <li>✅ Excellent air purifier</li>
+                                    <li>✅ Fast-growing trailing vine</li>
+                                    <li>✅ Great for hanging baskets</li>
+                                    <li>✅ Propagates easily in water</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2024 PlantShop. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

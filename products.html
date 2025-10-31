@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>PlantShop - Products</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="nav-container">
+                    <div class="nav-logo">
+                        <h1>🌱 PlantShop</h1>
+                    </div>
+                    <div class="nav-menu">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="products.html" class="nav-link active"
+                            >Products</a
+                        >
+                        <a href="cart.html" class="nav-link"
+                            >Cart (<span id="cart-count">0</span>)</a
+                        >
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="page-header">
+                <div class="container">
+                    <h2>All Products</h2>
+                    <p>Discover our complete collection of beautiful plants</p>
+                </div>
+            </section>
+
+            <section class="all-products">
+                <div class="container">
+                    <div class="products-grid">
+                        <div class="product-card" data-testid="product-1">
+                            <a href="product-1.html" class="product-link">
+                                <div class="cartoon-plant-image plant-1">
+                                    🌿
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">
+                                        Monstera Deliciosa
+                                    </h4>
+                                    <p class="product-description">
+                                        Beautiful split-leaf plant perfect for
+                                        indoor spaces
+                                    </p>
+                                    <div class="product-price">$24.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="1"
+                                data-product-name="Monstera Deliciosa"
+                                data-product-price="24.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div class="product-card" data-testid="product-2">
+                            <a href="product-2.html" class="product-link">
+                                <div class="cartoon-plant-image plant-2">
+                                    🌳
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">
+                                        Fiddle Leaf Fig
+                                    </h4>
+                                    <p class="product-description">
+                                        Elegant tree-like plant with large
+                                        glossy leaves
+                                    </p>
+                                    <div class="product-price">$39.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="2"
+                                data-product-name="Fiddle Leaf Fig"
+                                data-product-price="39.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div class="product-card" data-testid="product-3">
+                            <a href="product-3.html" class="product-link">
+                                <div class="cartoon-plant-image plant-3">
+                                    🐍🌱
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">Snake Plant</h4>
+                                    <p class="product-description">
+                                        Low-maintenance plant perfect for
+                                        beginners
+                                    </p>
+                                    <div class="product-price">$19.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="3"
+                                data-product-name="Snake Plant"
+                                data-product-price="19.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div class="product-card" data-testid="product-4">
+                            <a href="product-4.html" class="product-link">
+                                <div class="cartoon-plant-image plant-4">
+                                    🌲
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">Rubber Plant</h4>
+                                    <p class="product-description">
+                                        Glossy leaves and easy care make this a
+                                        favorite
+                                    </p>
+                                    <div class="product-price">$29.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="4"
+                                data-product-name="Rubber Plant"
+                                data-product-price="29.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div class="product-card" data-testid="product-5">
+                            <a href="product-5.html" class="product-link">
+                                <div class="cartoon-plant-image plant-5">
+                                    🍃
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">Golden Pothos</h4>
+                                    <p class="product-description">
+                                        Trailing vine perfect for hanging
+                                        baskets or shelves
+                                    </p>
+                                    <div class="product-price">$15.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="5"
+                                data-product-name="Golden Pothos"
+                                data-product-price="15.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div class="product-card" data-testid="product-6">
+                            <a href="product-6.html" class="product-link">
+                                <div class="cartoon-plant-image plant-6">
+                                    🌺🌿
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">Peace Lily</h4>
+                                    <p class="product-description">
+                                        Beautiful white blooms and air-purifying
+                                        qualities
+                                    </p>
+                                    <div class="product-price">$22.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="6"
+                                data-product-name="Peace Lily"
+                                data-product-price="22.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div class="product-card" data-testid="product-7">
+                            <a href="product-7.html" class="product-link">
+                                <div class="cartoon-plant-image plant-7">
+                                    🌿🌿
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">ZZ Plant</h4>
+                                    <p class="product-description">
+                                        Extremely low-maintenance with stunning
+                                        dark green leaves
+                                    </p>
+                                    <div class="product-price">$27.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="7"
+                                data-product-name="ZZ Plant"
+                                data-product-price="27.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div class="product-card" data-testid="product-8">
+                            <a href="product-8.html" class="product-link">
+                                <div class="cartoon-plant-image plant-8">
+                                    🕷️🌱
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">Spider Plant</h4>
+                                    <p class="product-description">
+                                        Fast-growing with cascading baby plants
+                                    </p>
+                                    <div class="product-price">$12.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="8"
+                                data-product-name="Spider Plant"
+                                data-product-price="12.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div class="product-card" data-testid="product-9">
+                            <a href="product-9.html" class="product-link">
+                                <div class="cartoon-plant-image plant-9">
+                                    🌵
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">Aloe Vera</h4>
+                                    <p class="product-description">
+                                        Medicinal succulent with healing
+                                        properties
+                                    </p>
+                                    <div class="product-price">$18.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="9"
+                                data-product-name="Aloe Vera"
+                                data-product-price="18.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+
+                        <div class="product-card" data-testid="product-10">
+                            <a href="product-10.html" class="product-link">
+                                <div class="cartoon-plant-image plant-10">
+                                    💚🌱
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">
+                                        Heart-Leaf Philodendron
+                                    </h4>
+                                    <p class="product-description">
+                                        Heart-shaped leaves on climbing vines
+                                    </p>
+                                    <div class="product-price">$16.99</div>
+                                </div>
+                            </a>
+                            <button
+                                class="add-to-cart-btn"
+                                data-product-id="10"
+                                data-product-name="Heart-Leaf Philodendron"
+                                data-product-price="16.99"
+                            >
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2024 PlantShop. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
